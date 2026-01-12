@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         child: Column(
           children: [
             Center(
-              child: Text('Bienvenido'),
+              child: Text('Bienvenido al mundo de Juanito'),
               ),
             SizedBox(height: 20),
             ElevatedButton(
